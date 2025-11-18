@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <!-- 内容区域 - 使用ScrollView包裹以支持滚动 -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- 第一行 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="1dp">
+
+                <Button
+                    android:id="@+id/button"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="1dp"
+                    android:background="@drawable/rect_button_bg"
+                    android:maxLines="1"
+                    android:padding="1dp"
+                    android:text="One,One" />
+
+                <Button
+                    android:layout_width="120dp"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="1dp"
+                    android:background="@drawable/rect_button_bg"
+                    android:maxLines="1"
+                    android:padding="1dp"
+                    android:text="One,Two" />
+
+                <Button
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="1dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/rect_button_bg"
+                    android:maxLines="1"
+                    android:padding="1dp"
+                    android:text="One,Three" />
+
+                <Button
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="1dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/rect_button_bg"
+                    android:maxLines="1"
+                    android:padding="1dp"
+                    android:text="One,Four" />
+            </LinearLayout>
+
+            <!-- 第二行 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="1dp"
+                    android:background="@drawable/rect_button_bg"
+                    android:maxLines="1"
+                    android:padding="1dp"
+                    android:text="Two,One" />
+
+                <Button
+                    android:layout_width="120dp"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="1dp"
+                    android:background="@drawable/rect_button_bg"
+                    android:maxLines="1"
+                    android:padding="1dp"
+                    android:text="Two,Two" />
+
+                <Button
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="1dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/rect_button_bg"
+                    android:maxLines="1"
+                    android:padding="1dp"
+                    android:text="Two,Three" />
+
+                <Button
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="1dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/rect_button_bg"
+                    android:maxLines="1"
+                    android:padding="1dp"
+                    android:text="Two,Four" />
+            </LinearLayout>
+
+            <!-- 第三行 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:layout_width="110dp"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="1dp"
+                    android:background="@drawable/rect_button_bg"
+                    android:maxLines="1"
+                    android:padding="1dp"
+                    android:text="Three,One" />
+
+                <Button
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="1dp"
+                    android:background="@drawable/rect_button_bg"
+                    android:maxLines="1"
+                    android:padding="1dp"
+                    android:text="Three,Two" />
+
+                <Button
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="1dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/rect_button_bg"
+                    android:maxLines="1"
+                    android:padding="1dp"
+                    android:text="Three,Three" />
+
+                <Button
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="1dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/rect_button_bg"
+                    android:maxLines="1"
+                    android:padding="1dp"
+                    android:text="Three,Four" />
+            </LinearLayout>
+
+            <!-- 第四行 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="1dp"
+                    android:background="@drawable/rect_button_bg"
+                    android:maxLines="1"
+                    android:padding="1dp"
+                    android:text="Four,One" />
+
+                <Button
+                    android:layout_width="120dp"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="1dp"
+                    android:background="@drawable/rect_button_bg"
+                    android:maxLines="1"
+                    android:padding="1dp"
+                    android:text="Four,Two" />
+
+                <Button
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="1dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/rect_button_bg"
+                    android:maxLines="1"
+                    android:padding="1dp"
+                    android:text="Four,Three" />
+
+                <Button
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="1dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/rect_button_bg"
+                    android:maxLines="1"
+                    android:padding="1dp"
+                    android:text="Four,Four" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- 底部导航栏 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="#f5f5f5"
+        android:orientation="horizontal"
+        android:paddingTop="5dp"
+        android:paddingBottom="5dp">
+
+        <!-- 首页 -->
+        <Button
+            android:id="@+id/nav_home"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/rect_button_bg"
+            android:text="实验1-1"
+            android:textSize="12sp" />
+
+        <!-- 分类 -->
+        <Button
+            android:id="@+id/nav_category"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/rect_button_bg"
+            android:text="实验1-2"
+            android:textSize="12sp" />
+
+        <!-- 发现 -->
+        <Button
+            android:id="@+id/nav_discovery"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/rect_button_bg"
+            android:text="实验1-3"
+            android:textSize="12sp" />
+
+        <!-- 我的 -->
+        <Button
+            android:id="@+id/nav_mine"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/rect_button_bg"
+            android:text="实验1-4"
+            android:textSize="12sp" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+<item
+    android:id="@+id/menu_font_size"
+    android:title="@string/wordsize"
+    >
+    <menu>
+        <group android:checkableBehavior="single">
+            <item
+                android:id="@+id/font_small"
+                android:title="@string/small"
+                />
+            <item
+                android:id="@+id/font_medium"
+                android:title="@string/medium"
+                />
+            <item
+                android:id="@+id/font_big"
+                android:title="@string/big"/>
+        </group>
+    </menu>
+</item>
+    <item
+        android:id="@+id/menu_normal"
+        android:title="@string/normalmenu"/>
+
+    <item
+        android:id="@+id/menu_font_color"
+        android:title="@string/wordcolor"
+        >
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:id="@+id/color_red"
+                    android:title="@string/red"
+                    />
+                <item
+                    android:id="@+id/color_black"
+                    android:title="@string/black"
+                    />
+            </group>
+        </menu>
+    </item>
+
+</menu>

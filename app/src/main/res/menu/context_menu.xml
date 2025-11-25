@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/menu_delete"
+        android:title="删除"
+        android:icon="@android:drawable/ic_menu_delete"
+        app:showAsAction="ifRoom|withText" />
+    <item
+        android:id="@+id/menu_share"
+        android:title="分享"
+        android:icon="@android:drawable/ic_menu_share"
+        app:showAsAction="ifRoom|withText" />
+    <item
+        android:id="@+id/menu_copy"
+        android:title="复制"
+        android:icon="@android:drawable/ic_menu_edit"
+        app:showAsAction="ifRoom|withText" />
+    <item
+        android:id="@+id/menu_more"
+        android:title="更多"
+        android:icon="@android:drawable/ic_menu_more"
+        app:showAsAction="ifRoom|withText" />
+</menu>
